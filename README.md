@@ -1,7 +1,7 @@
 # Guardian Heroes (XBLA) recompilation
 
 Static recompilation of **Guardian Heroes** (2011, Xbox 360 Live Arcade, Treasure/Sega, title ID `58410B2B`)
-for **Nintendo Switch** and **PC (Linux)**. It uses the [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk) v0.10.0.
+for **Nintendo Switch** and **PC (Windows & Linux)**. It uses the [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk) v0.10.0.
 
 **This project contains no game data.** You need your own copy of the game. The release files hold only the
 recompiled program and the renderer. They do not hold the game's graphics, sound or music.
@@ -12,7 +12,7 @@ recompiled program and the renderer. They do not hold the game's graphics, sound
 | --- | --- | --- |
 | Nintendo Switch | deko3d | Plays at 60 fps on hardware, with sound (libnx audout). Both graphics modes (Remix and Original) work. |
 | Linux x86-64 | Vulkan | Plays. Keyboard and gamepad. In-game settings window. Sound uses SDL audio (not yet checked by ear). |
-| Windows x86-64 | Vulkan | Plays (title and story checked, keyboard works). Build: MSVC headers and libraries with clang. Gamepad not yet checked on Windows. |
+| Windows x86-64 | Vulkan | Plays (title and story checked, keyboard works). Build: MSVC headers and libraries with clang.  |
 
 Known gaps: Xbox Live features, the avatar items, and the camera are not supported. Sprite replacement (mods) works on Switch only
 (see "Sprite mods" below). Switch applet mode (launch from the album) is not tested.
